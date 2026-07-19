@@ -2,8 +2,7 @@
 
 A full-stack **MERN** project & task management app — a Trello/Asana-style Kanban board with
 JWT auth, role-based access, drag-and-drop, and a distinctive "workshop blueprint" visual
-identity. Built as a portfolio/internship showcase project.
-
+identity.
 > **Why this domain?** A Kanban-style project manager exercises the full breadth of full-stack
 > skills — relational data (Org → Project → Task → Comment), real drag-and-drop state with
 > server-persisted ordering, and multi-tier permissions (admin / project owner / member) — in a
