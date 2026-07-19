@@ -1,0 +1,29 @@
+[
+  {
+    "id": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "name": "Alex Admin",
+    "email": "admin@forgeboard.dev",
+    "passwordHash": "$2a$10$F6VnIxcZs5834pUWShKCPemCHUvFdnI8Q2uOxy1tR9R6vg6HXq63m",
+    "role": "admin",
+    "avatarColor": "#F4A300",
+    "createdAt": "2026-07-19T17:05:45.765Z"
+  },
+  {
+    "id": "80045a4c-1ccb-4afd-acc8-1e96f9939375",
+    "name": "Sam Member",
+    "email": "sam@forgeboard.dev",
+    "passwordHash": "$2a$10$8uBTM0NAMOnA/RbKihFp1uotnQaithf3NoUPdo2DhMHlysV1YbaWS",
+    "role": "member",
+    "avatarColor": "#2B4570",
+    "createdAt": "2026-07-19T17:05:45.767Z"
+  },
+  {
+    "id": "14e5c9a6-c913-421e-8ee6-25771f9a0223",
+    "name": "Alyan Riaz",
+    "email": "alyanriaz123@gmail.com",
+    "passwordHash": "$2a$10$yuCBtdZrYWkVAbTzgFILj.j/iA5X1KptBGCikCl8cQGB/uIj.Vms.",
+    "role": "member",
+    "avatarColor": "#0F7A82",
+    "createdAt": "2026-07-19T17:11:08.222Z"
+  }
+]

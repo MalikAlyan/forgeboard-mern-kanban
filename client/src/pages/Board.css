@@ -1,0 +1,138 @@
+.board-wrap {
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 28px;
+}
+
+.board-loading, .board-error {
+  padding: 60px;
+  color: var(--slate-soft);
+  text-align: center;
+}
+
+.board-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.board-back {
+  background: none;
+  border: none;
+  color: var(--slate-soft);
+  font-size: 12.5px;
+  padding: 0;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.board-back:hover {
+  color: var(--ink);
+}
+
+.board-head h1 {
+  font-size: 24px;
+}
+
+.board-desc {
+  color: var(--slate-soft);
+  font-size: 13.5px;
+  margin-top: 4px;
+  max-width: 520px;
+}
+
+.board-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.board-avatars {
+  display: flex;
+}
+
+.board-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--paper);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -8px;
+}
+
+.board-avatar:first-child {
+  margin-left: 0;
+}
+
+.btn-secondary {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  color: var(--slate);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  border-color: var(--ink);
+}
+
+.board-filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.board-search {
+  flex: 1;
+  max-width: 280px;
+  padding: 8px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  background: #fff;
+}
+
+.board-search:focus {
+  border-color: var(--ink);
+  outline: none;
+}
+
+.board-filters select {
+  width: auto;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.board-filter-note {
+  font-size: 11px;
+  color: var(--amber-deep);
+  margin-left: 4px;
+}
+
+.board-columns {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background:
+    repeating-linear-gradient(0deg, rgba(20,33,61,0.05) 0, rgba(20,33,61,0.05) 1px, transparent 1px, transparent 28px),
+    repeating-linear-gradient(90deg, rgba(20,33,61,0.05) 0, rgba(20,33,61,0.05) 1px, transparent 1px, transparent 28px),
+    var(--paper-dim);
+  min-height: 0;
+}

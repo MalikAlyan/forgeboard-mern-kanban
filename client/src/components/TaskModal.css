@@ -1,0 +1,135 @@
+.task-modal-status {
+  font-size: 11px;
+  color: var(--slate-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 14px;
+}
+
+.task-modal-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  background: #fff;
+  color: var(--slate);
+}
+
+select:focus, input[type="date"]:focus {
+  border-color: var(--ink);
+  outline: none;
+}
+
+.task-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.btn-danger {
+  background: transparent;
+  border: 1.5px solid rgba(230, 57, 70, 0.4);
+  color: var(--signal-red);
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.btn-danger:hover {
+  background: rgba(230, 57, 70, 0.08);
+}
+
+.task-comments {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.task-comments h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.task-comments-empty {
+  font-size: 13px;
+  color: var(--slate-soft);
+  margin-bottom: 10px;
+}
+
+.task-comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 220px;
+  overflow-y: auto;
+  margin-bottom: 14px;
+}
+
+.task-comment {
+  display: flex;
+  gap: 10px;
+}
+
+.task-comment-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.task-comment-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.task-comment-meta strong {
+  font-size: 13px;
+}
+
+.task-comment-meta .mono {
+  font-size: 10.5px;
+  color: var(--slate-soft);
+}
+
+.task-comment p {
+  font-size: 13.5px;
+  color: var(--slate);
+  line-height: 1.5;
+}
+
+.task-comment-form {
+  display: flex;
+  gap: 8px;
+}
+
+.task-comment-form input {
+  flex: 1;
+  padding: 9px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+}
+
+.task-comment-form input:focus {
+  border-color: var(--ink);
+  outline: none;
+}

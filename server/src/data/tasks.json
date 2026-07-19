@@ -1,0 +1,72 @@
+[
+  {
+    "id": "b84c5427-7b49-4681-96af-d2193ea53972",
+    "projectId": "6afc164f-6af7-4c33-bf07-562a622e85d5",
+    "title": "Set up CI pipeline",
+    "description": "Configure GitHub Actions for lint + test on every PR.",
+    "status": "todo",
+    "priority": "medium",
+    "assigneeId": "80045a4c-1ccb-4afd-acc8-1e96f9939375",
+    "dueDate": null,
+    "position": 0,
+    "createdBy": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "createdAt": "2026-07-19T17:05:45.776Z",
+    "updatedAt": "2026-07-19T17:05:45.776Z"
+  },
+  {
+    "id": "be272fb7-b47f-4f28-9795-54e229a5955c",
+    "projectId": "6afc164f-6af7-4c33-bf07-562a622e85d5",
+    "title": "Design the landing page hero",
+    "description": "Blueprint-styled hero with animated pin markers.",
+    "status": "todo",
+    "priority": "high",
+    "assigneeId": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "dueDate": null,
+    "position": 1,
+    "createdBy": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "createdAt": "2026-07-19T17:05:45.776Z",
+    "updatedAt": "2026-07-19T17:05:45.776Z"
+  },
+  {
+    "id": "0e4c1297-b3e1-49f6-8dbb-dc47674aaf69",
+    "projectId": "6afc164f-6af7-4c33-bf07-562a622e85d5",
+    "title": "Build kanban drag-and-drop",
+    "description": "Implement column reordering with persisted positions.",
+    "status": "inprogress",
+    "priority": "urgent",
+    "assigneeId": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "dueDate": null,
+    "position": 0,
+    "createdBy": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "createdAt": "2026-07-19T17:05:45.776Z",
+    "updatedAt": "2026-07-19T17:05:45.776Z"
+  },
+  {
+    "id": "6acc9afa-dfdd-4593-92cf-5a804d1815b6",
+    "projectId": "6afc164f-6af7-4c33-bf07-562a622e85d5",
+    "title": "Write API documentation",
+    "description": "Document all REST endpoints in the README.",
+    "status": "review",
+    "priority": "low",
+    "assigneeId": "80045a4c-1ccb-4afd-acc8-1e96f9939375",
+    "dueDate": null,
+    "position": 0,
+    "createdBy": "80045a4c-1ccb-4afd-acc8-1e96f9939375",
+    "createdAt": "2026-07-19T17:05:45.776Z",
+    "updatedAt": "2026-07-19T17:05:45.776Z"
+  },
+  {
+    "id": "9c8799e0-2e20-4342-9ed0-cdda9c4af6fe",
+    "projectId": "6afc164f-6af7-4c33-bf07-562a622e85d5",
+    "title": "Project scaffolding",
+    "description": "Initialize client + server workspaces.",
+    "status": "done",
+    "priority": "medium",
+    "assigneeId": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "dueDate": null,
+    "position": 0,
+    "createdBy": "5b34ca81-f615-439c-a2dc-426ac99a8f78",
+    "createdAt": "2026-07-19T17:05:45.776Z",
+    "updatedAt": "2026-07-19T17:05:45.776Z"
+  }
+]
