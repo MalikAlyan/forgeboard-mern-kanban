@@ -10,6 +10,22 @@ identity.
 
 ![Tech](https://img.shields.io/badge/stack-MERN-14213D) ![Auth](https://img.shields.io/badge/auth-JWT-F2A93B) ![License](https://img.shields.io/badge/license-MIT-3C9D6C)
 
+
+## 🌐 Live demo
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/MalikAlyan/forgeboard-mern-kanban)
+
+Demo logins:  
+Admin: `admin@forgeboard.dev` / `Admin123!`  
+Member: `sam@forgeboard.dev` / `Member123!`
+
+The demo runs on Render's free tier, so the first visit after a quiet period can take up to a minute to wake up, and demo data resets when the server restarts.
+
+### Deploying it yourself
+The repo includes a `render.yaml` blueprint. In production, Express serves the built React app and the API from one service:
+- `npm run build` installs both packages and builds `client/dist`
+- `npm start` runs the Express server, which serves `/api/*` and the React app
+
 ---
 
 ## ✨ Features

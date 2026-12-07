@@ -1,0 +1,13 @@
+{
+  "name": "forgeboard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root scripts to build the React client and run the Express server as one service",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "npm install --prefix server && npm install --prefix client --include=dev && npm run build --prefix client",
+    "start": "npm start --prefix server"
+  }
+}
