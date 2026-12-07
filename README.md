@@ -13,18 +13,17 @@ identity.
 
 ## 🌐 Live demo
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/MalikAlyan/forgeboard-mern-kanban)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/MalikAlyan/forgeboard-mern-kanban)
 
 Demo logins:  
 Admin: `admin@forgeboard.dev` / `Admin123!`  
 Member: `sam@forgeboard.dev` / `Member123!`
 
-The demo runs on Render's free tier, so the first visit after a quiet period can take up to a minute to wake up, and demo data resets when the server restarts.
+The demo runs on Vercel: the React app is served as static files and the Express API runs as a serverless function. Demo data lives in temporary storage, so changes reset from time to time.
 
 ### Deploying it yourself
-The repo includes a `render.yaml` blueprint. In production, Express serves the built React app and the API from one service:
-- `npm run build` installs both packages and builds `client/dist`
-- `npm start` runs the Express server, which serves `/api/*` and the React app
+- **Vercel (free, no card):** import the repo at vercel.com/new and click Deploy. `vercel.json` builds `client/` and serves `api/index.js` (the Express app) as a serverless function.
+- **Any Node host (Render, Railway):** `npm run build` then `npm start`. Express serves both the API and the built React app. A `render.yaml` blueprint is included.
 
 ---
 

@@ -46,6 +46,10 @@ app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ message: err.message || 'Internal server error.' });
 });
 
-app.listen(PORT, () => {
-  console.log(`Forgeboard API listening on http://localhost:${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Forgeboard API listening on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
